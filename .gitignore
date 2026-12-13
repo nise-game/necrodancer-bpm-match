@@ -1,0 +1,6 @@
+__pycache__/
+.bpm-cache.json
+assignment.md
+assignment.json
+bpm-match/
+bpm-match-*/
